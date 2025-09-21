@@ -1,0 +1,18 @@
+# Firebase configuration file 
+google-services.json 
+ 
+# Gradle files 
+.gradle/ 
+build/ 
+local.properties 
+ 
+# Android Studio 
+.idea/ 
+*.iml 
+ 
+# OS-specific files 
+.DS_Store 
+Thumbs.db 
+ 
+# Log files 
+*.log 
